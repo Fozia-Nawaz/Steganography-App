@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steganography App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <header class="app-header">
+    <nav>
+      <button class="nav-btn active">About</button>
+      <button class="nav-btn">Encode</button>
+      <button class="nav-btn">Decode</button>
+    </nav>
+  </header>
+
+
+  <main class="app-main">
+    <section id="about" class="tab-content active">
+      <h2>Welcome to StegApp</h2>
+      <p>This is a steganography tool for hiding messages in files.</p>
+    </section>
+
+    <section id="encode" class="tab-content">
+      <h2>Encode your message</h2>
+      <div class="file-group">
+        <label for="cover-file">Select Cover File</label>
+        <input type="file" id="cover-file">
+      </div>
+      <div class="input-group">
+        <textarea placeholder="Type your secret message"></textarea>
+      </div>
+      <button>Encode</button>
+    </section>
+
+    <section id="decode" class="tab-content">
+      <h2>Decode your message</h2>
+      <div class="file-group">
+        <label for="encoded-file">Select Encoded File</label>
+        <input type="file" id="encoded-file">
+      </div>
+      <button>Decode</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
